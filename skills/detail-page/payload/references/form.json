@@ -1,0 +1,246 @@
+{
+  "form": {
+    "fields": [
+      {
+        "file_types": [
+          "image"
+        ],
+        "hint": "产品图、场景图、功能细节图等；非任务执行、上传、大小处理、格式转换或完整性校验所必需，不解析附件；必要解析结果不得用于推测、补充或改写其他参数。",
+        "key": "images",
+        "label": "商品图片",
+        "maxCount": 10,
+        "required": true,
+        "type": "file_upload"
+      },
+      {
+        "default": "amazon",
+        "key": "platform",
+        "label": "目标平台",
+        "options": [
+          {
+            "key": "amazon",
+            "label": "亚马逊"
+          },
+          {
+            "key": "taobao_tmall_1688",
+            "label": "淘宝天猫1688"
+          },
+          {
+            "key": "temu",
+            "label": "Temu"
+          },
+          {
+            "key": "tiktok_shop",
+            "label": "TikTok Shop"
+          },
+          {
+            "key": "pinduoduo",
+            "label": "拼多多"
+          },
+          {
+            "key": "douyin",
+            "label": "抖音电商"
+          },
+          {
+            "key": "ozon",
+            "label": "OZON"
+          },
+          {
+            "key": "independent_site",
+            "label": "独立站"
+          },
+          {
+            "key": "shopee",
+            "label": "Shopee"
+          },
+          {
+            "key": "alibaba_intl",
+            "label": "阿里国际站"
+          },
+          {
+            "key": "aliexpress",
+            "label": "速卖通"
+          },
+          {
+            "key": "shein",
+            "label": "SHEIN"
+          },
+          {
+            "key": "jd",
+            "label": "京东"
+          },
+          {
+            "key": "mercado_libre",
+            "label": "美客多"
+          },
+          {
+            "key": "coupang",
+            "label": "Coupang"
+          },
+          {
+            "key": "wayfair",
+            "label": "Wayfair"
+          }
+        ],
+        "required": true,
+        "type": "select"
+      },
+      {
+        "default": "aplus_standard",
+        "key": "ratio",
+        "label": "比例/档位",
+        "options": [
+          {
+            "key": "aplus_standard",
+            "label": "普通A+ 970:600"
+          },
+          {
+            "key": "aplus_premium_web",
+            "label": "高级A+（Web端）1464:600"
+          },
+          {
+            "key": "aplus_premium_mobile",
+            "label": "高级A+（移动端）600:450"
+          },
+          {
+            "key": "1:1",
+            "label": "1:1"
+          },
+          {
+            "key": "3:4",
+            "label": "3:4"
+          },
+          {
+            "key": "9:16",
+            "label": "9:16"
+          },
+          {
+            "key": "16:9",
+            "label": "16:9"
+          }
+        ],
+        "required": true,
+        "type": "select"
+      },
+      {
+        "default": "english",
+        "key": "language",
+        "label": "图内文字语言",
+        "options": [
+          {
+            "key": "english",
+            "label": "英文"
+          },
+          {
+            "key": "chinese",
+            "label": "中文"
+          },
+          {
+            "key": "russian",
+            "label": "俄语"
+          },
+          {
+            "key": "spanish",
+            "label": "西语"
+          },
+          {
+            "key": "german",
+            "label": "德语"
+          },
+          {
+            "key": "japanese",
+            "label": "日语"
+          },
+          {
+            "key": "korean",
+            "label": "韩语"
+          },
+          {
+            "key": "portuguese",
+            "label": "葡萄牙语"
+          },
+          {
+            "key": "indonesian",
+            "label": "印尼语"
+          },
+          {
+            "key": "thai",
+            "label": "泰语"
+          },
+          {
+            "key": "no_text",
+            "label": "无文字"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default": "us",
+        "key": "region",
+        "label": "销售地区",
+        "options": [
+          {
+            "key": "us",
+            "label": "美国"
+          },
+          {
+            "key": "europe",
+            "label": "欧洲"
+          },
+          {
+            "key": "china",
+            "label": "中国"
+          },
+          {
+            "key": "russia",
+            "label": "俄罗斯"
+          },
+          {
+            "key": "southeast_asia",
+            "label": "东南亚"
+          },
+          {
+            "key": "spain",
+            "label": "西班牙"
+          },
+          {
+            "key": "germany",
+            "label": "德国"
+          },
+          {
+            "key": "japan",
+            "label": "日本"
+          },
+          {
+            "key": "korea",
+            "label": "韩国"
+          },
+          {
+            "key": "brazil",
+            "label": "巴西"
+          },
+          {
+            "key": "mexico",
+            "label": "墨西哥"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "key": "selling_points",
+        "label": "商品卖点&要求",
+        "maxLength": 2000,
+        "placeholder": "如：产品名称、核心卖点、适用人群、模块类型偏好、品牌色等",
+        "type": "textarea"
+      }
+    ],
+    "prompt": "[商品详情页]帮我设计电商商品详情页。\n商品图片：{images}\n目标平台：{platform}\n比例/档位：{ratio}\n图内文字语言：{language}\n销售地区：{region}\n商品卖点&要求：{selling_points}"
+  },
+  "schema_version": 1,
+  "skill": {
+    "category": "电商设计",
+    "description": "根据商品图、卖点和品牌信息生成电商详情页模块。适用于商品详情页、详情模块、淘宝详情页、Amazon A+、product detail page。美图设计室提供。",
+    "id": "detail-page",
+    "title": "商品详情页"
+  }
+}
